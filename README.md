@@ -125,6 +125,7 @@ Skills are `SKILL.md` folders an agent loads on demand. Prefer small, inspectabl
 - [Copyhackers](https://copyhackers.com/) — Direct-response copy without the guru costume.
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) — See what you actually published.
 - [Google Search Console](https://search.google.com/search-console) — First measurement tool. Paid suites later.
+- [SpokesX Video Chapters and Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) — Free browser-local generator and validator for Open Graph video meta tags, X social cards, YouTube 00:00 chapter timestamps, and mobile fold truncation without sign-up or uploads.
 
 ## Boring niches that print
 
